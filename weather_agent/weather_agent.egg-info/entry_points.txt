@@ -1,0 +1,2 @@
+[console_scripts]
+weather_agent = main:app

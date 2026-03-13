@@ -1,0 +1,8 @@
+README.md
+setup.py
+weather_agent.egg-info/PKG-INFO
+weather_agent.egg-info/SOURCES.txt
+weather_agent.egg-info/dependency_links.txt
+weather_agent.egg-info/entry_points.txt
+weather_agent.egg-info/requires.txt
+weather_agent.egg-info/top_level.txt

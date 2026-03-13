@@ -1,0 +1,19 @@
+Metadata-Version: 2.4
+Name: weather_agent
+Version: 1.0.0
+Summary: 阿里云百炼高代码应用 - 天气查询智能体
+Author: Your Name
+Author-email: your@email.com
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.11
+Requires-Python: >=3.10
+Requires-Dist: flask>=2.0
+Requires-Dist: openai>=1.0.0
+Requires-Dist: agentscope-runtime>=1.0.0
+Dynamic: author
+Dynamic: author-email
+Dynamic: classifier
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
